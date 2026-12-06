@@ -663,6 +663,16 @@ header.masthead .intro-text .intro-heading {
 	border-top: 1px solid rgba(0, 0, 0, .15)
 }
 
+/* Georgia Tech course cards: term under the title */
+.posts .course-term {
+	text-align: center;
+	font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	font-size: .8rem;
+	font-weight: 700;
+	color: #45a29e;
+	margin-bottom: .4rem
+}
+
 .gt-posts {
 	width: 100%;
 	margin-top: 1rem
