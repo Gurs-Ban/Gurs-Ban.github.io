@@ -1,7 +1,0 @@
-{
-  "version": "0.0.1",
-  "configurations": [
-    { "name": "site", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "8123"], "port": 8123 },
-    { "name": "original", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "8124", "--directory", "C:/Users/Gurs/AppData/Local/Temp/claude/s/624334382735/scratchpad/original-site"], "port": 8124 }
-  ]
-}
