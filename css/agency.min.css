@@ -196,9 +196,7 @@ img::-moz-selection {
 
 #mainNav .navbar-brand {
 	color: #66ffff;
-	font-weight: 700;
-	letter-spacing: .02em;
-	font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'
+	font-family: 'Kaushan Script', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'
 }
 
 #mainNav .navbar-brand.active,
@@ -602,6 +600,67 @@ header.masthead .intro-text .intro-heading {
 
 .timeline .timeline-body a.link {
 	text-decoration: underline
+}
+
+/* Résumé: solid button in the header, outlined link in the nav */
+.masthead-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 16px
+}
+
+.btn-resume {
+	background-color: #66ffff;
+	border: 1px solid #66ffff;
+	color: #0b0c10;
+	font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	font-weight: 700;
+	text-transform: uppercase
+}
+
+.btn-resume:hover,
+.btn-resume:focus {
+	background-color: #45a29e;
+	border-color: #45a29e;
+	color: #fff
+}
+
+#mainNav .navbar-nav .nav-item .nav-link.nav-resume {
+	color: #66ffff;
+	font-weight: 700
+}
+
+@media (min-width:992px) {
+	#mainNav .navbar-nav .nav-item .nav-link.nav-resume {
+		border: 1px solid #66ffff;
+		border-radius: 4px;
+		padding: .35em .9em;
+		margin-left: .5em
+	}
+	#mainNav .navbar-nav .nav-item .nav-link.nav-resume:hover {
+		background-color: #66ffff;
+		color: #0b0c10
+	}
+}
+
+/* Academics: school/date line and divider between degrees */
+.academics-meta {
+	font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	font-weight: 700;
+	color: #45a29e;
+	margin-bottom: .75rem
+}
+
+.academics-divider {
+	margin: 3rem 0 1rem;
+	border-top: 1px solid rgba(0, 0, 0, .15)
+}
+
+.gt-posts {
+	width: 100%;
+	margin-top: 1rem
 }
 
 @media (min-width:768px) {
