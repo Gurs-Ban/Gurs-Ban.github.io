@@ -621,10 +621,15 @@ header.masthead .intro-text .intro-heading {
 }
 
 .btn-resume:hover,
-.btn-resume:focus {
+.btn-resume:focus,
+.btn-resume:active {
 	background-color: #45a29e;
 	border-color: #45a29e;
 	color: #fff
+}
+
+.btn-resume:focus {
+	box-shadow: 0 0 0 .2rem rgba(102, 255, 255, .35)
 }
 
 #mainNav .navbar-nav .nav-item .nav-link.nav-resume {
